@@ -887,6 +887,8 @@ func TestBrowserContextGrantPermissions(t *testing.T) {
 		{name: "clipboard-read", permission: "clipboard-read"},
 		{name: "clipboard-write", permission: "clipboard-write"},
 		{name: "payment-handler", permission: "payment-handler"},
+		{name: "local-network", permission: "local-network"},
+		{name: "loopback-network", permission: "loopback-network"},
 		{name: "fake-permission", permission: "fake-permission", wantErr: `"fake-permission" is an invalid permission`},
 	}
 

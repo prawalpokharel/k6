@@ -234,6 +234,8 @@ func (b *BrowserContext) GrantPermissions(permissions []string, opts GrantPermis
 		"clipboard-read":       {Name: "clipboard-read"},
 		"clipboard-write":      {Name: "clipboard-write"},
 		"payment-handler":      {Name: "payment-handler"},
+		"local-network":        {Name: "local-network"},
+		"loopback-network":     {Name: "loopback-network"},
 	}
 
 	descriptors := make([]*cdpbrowser.PermissionDescriptor, 0, len(permissions))
